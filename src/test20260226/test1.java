@@ -19,7 +19,7 @@ public class test1 {
 
 			Connection conn = DriverManager.getConnection(url, user, password);
 
-			System.out.println("✅ MySQL 连接成功！");
+			System.out.println("✅ MySQL 连接成功1111！");
 
 			// 2. 执行查询 (注意数据库名要对)
 			Statement stmt = conn.createStatement();
